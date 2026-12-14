@@ -25,26 +25,26 @@ commercial). Repo: hpintojr/b-p-cleaners. The unmodified template has been impor
 02 Projects/B&P Cleaners/LOCK.md
 ```
 
-### Benny & Penny's Adventures
+### Benny & Penny Adventures
 
 The customer portal, digital delivery, gifting, readable-slot controls, Google Places address work, checkout safeguards, email DNS, and cart-recovery foundations are built. Active work is recovery validation, actual product assets/files, policy copy, inbox placement, and LuLu research.
 
 ```txt
-02 Projects/Benny & Penny's Adventures/[C] Backlog & Launch Checklist.md
-02 Projects/Benny & Penny's Adventures/[C] Product Assets Digital Delivery Gifting and Marketing Handoff.md
-02 Projects/Benny & Penny's Adventures/[C] Google Places Address Autocomplete and Checkout Strategy.md
-02 Projects/Benny & Penny's Adventures/[C] Lulu Print on Demand Plan.md
+02 Projects/Benny & Penny Adventures/[C] Backlog & Launch Checklist.md
+02 Projects/Benny & Penny Adventures/[C] Product Assets Digital Delivery Gifting and Marketing Handoff.md
+02 Projects/Benny & Penny Adventures/[C] Google Places Address Autocomplete and Checkout Strategy.md
+02 Projects/Benny & Penny Adventures/[C] Lulu Print on Demand Plan.md
 ```
 
-### Benny & Penny's Adventures Book Series
+### Benny & Penny Adventures Book Series
 
 The 10-book production kit is canonical. The series remains in drafting/production preparation.
 
 ```txt
-02 Projects/Benny & Penny's Adventures Book Series/[C] AI Index & Commands.md
-02 Projects/Benny & Penny's Adventures Book Series/README.md
-02 Projects/Benny & Penny's Adventures Book Series/00-series-control/00-OFFICIAL-CATALOG.md
-02 Projects/Benny & Penny's Adventures Book Series/00-series-control/02-MASTER-PRODUCTION-DASHBOARD.md
+02 Projects/Benny & Penny Adventures Book Series/[C] AI Index & Commands.md
+02 Projects/Benny & Penny Adventures Book Series/README.md
+02 Projects/Benny & Penny Adventures Book Series/00-series-control/00-OFFICIAL-CATALOG.md
+02 Projects/Benny & Penny Adventures Book Series/00-series-control/02-MASTER-PRODUCTION-DASHBOARD.md
 ```
 
 ### bennyandpenny.com — Portfolio

@@ -26,7 +26,7 @@ This is an engineering target, not legal advice or a legal certification. Do not
 2. bennyandpennyadventures.com
    Customer-facing book, storefront, portal, library, gifting, order, and support experience.
 
-3. Benny & Penny's Adventures Book Series
+3. Benny & Penny Adventures Book Series
    Manuscripts, print files, e-books, audio, translations, illustrations, and production assets.
 ```
 

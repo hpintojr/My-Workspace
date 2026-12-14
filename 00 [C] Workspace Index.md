@@ -42,17 +42,17 @@ Read next:
 Project: bennyandpennyadventures.com
 Repository: hpintojr/bennyandpennyadventures
 Read next:
-- 02 Projects/Benny & Penny's Adventures/[C] Backlog & Launch Checklist.md
-- 02 Projects/Benny & Penny's Adventures/[C] Accessibility WCAG 2.2 AA Handoff.md
+- 02 Projects/Benny & Penny Adventures/[C] Backlog & Launch Checklist.md
+- 02 Projects/Benny & Penny Adventures/[C] Accessibility WCAG 2.2 AA Handoff.md
 ```
 
 ## Book Series
 
 ```txt
-02 Projects/Benny & Penny's Adventures Book Series/[C] AI Index & Commands.md
-02 Projects/Benny & Penny's Adventures Book Series/README.md
-02 Projects/Benny & Penny's Adventures Book Series/00-series-control/00-OFFICIAL-CATALOG.md
-02 Projects/Benny & Penny's Adventures Book Series/00-series-control/02-MASTER-PRODUCTION-DASHBOARD.md
+02 Projects/Benny & Penny Adventures Book Series/[C] AI Index & Commands.md
+02 Projects/Benny & Penny Adventures Book Series/README.md
+02 Projects/Benny & Penny Adventures Book Series/00-series-control/00-OFFICIAL-CATALOG.md
+02 Projects/Benny & Penny Adventures Book Series/00-series-control/02-MASTER-PRODUCTION-DASHBOARD.md
 ```
 
 ## MCD - Mercury Call Desk
